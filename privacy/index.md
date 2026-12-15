@@ -26,9 +26,22 @@ OAuth ile giriş yaptığınızda yalnızca e-postalarınızı okumak, yönetmek
 
 Yahoo/AOL hesaplarından alınan veriler yalnızca e-postalarınızı uygulamada göstermek ve sizin isteğinizle yönetmek (okundu işaretleme, taşıma, silme, gönderme vb.) için kullanılır. Bu veriler reklam, hedefleme, profil çıkarma, para kazanma veya etkileşim takibi için kullanılmaz; hiçbir üçüncü tarafla paylaşılmaz veya satılmaz.
 
-### Gmail anlık bildirimleri (isteğe bağlı)
+### Anlık bildirimler (Gmail ve Outlook)
 
-Gmail hesaplarında anlık bildirim etkinse, uygulama Gmail'e yeni posta bildirimi için kayıt olur ve Cloudflare üzerinde çalışan kendi sunucumuza Firebase Cloud Messaging (FCM) cihaz belirtecinizi gönderir. Sunucu, e-posta adresinizi doğrulamak için Gmail erişim belirtecini bir kez kullanır ve **saklamaz**; yalnızca e-posta adresinizin tek yönlü özeti (SHA-256) ile FCM belirtecini saklar. Yeni posta geldiğinde Google'dan gelen bildirim (e-posta içeriği içermez) telefonunuza "posta kutusu değişti" sinyali olarak iletilir; telefon yeni postayı doğrudan Gmail'den çeker. Diğer sağlayıcılar bu sunucuyu kullanmaz.
+Yeni postayı hemen haber verebilmek için Cloudflare üzerinde çalışan kendi sunucumuz kullanılır. Bu sunucu e-postalarınızın içeriğini hiçbir zaman almaz, görmez ve saklamaz. Sunucuda saklanan tek şey, e-posta adresinizin tek yönlü özeti (SHA-256) ile telefonunuzun Firebase Cloud Messaging (FCM) bildirim belirtecidir.
+
+- **Gmail:** Gmail'e "yeni posta gelince haber ver" kaydını telefonunuz kendi yaptığı için sunucu hiçbir Gmail verisine erişmez ve hiçbir Gmail API'sini çağırmaz. Hangi adrese ait olduğunuzu kanıtlamak için telefon, sunucuya Google oturum kimliğini (OpenID kimlik belirteci) gönderir. Bu belirteç posta erişimi vermez; sunucu onu Google'ın açık anahtarlarıyla doğrular ve saklamaz. Yeni posta geldiğinde Google sunucuya yalnızca adresinizi bildirir; sunucu telefonunuza içinde posta verisi olmayan bir "eşitle" sinyali gönderir ve telefon yeni postayı doğrudan Gmail'den çeker.
+- **Outlook:** Telefon, kayıt sırasında kısa ömürlü bir Microsoft Graph erişim belirteci gönderir. Sunucu bunu yalnızca yeni posta aboneliğini kurmak veya yenilemek için kullanır ve saklamaz. Microsoft yeni posta olduğunda yalnızca abonelik kimliğini bildirir, posta içeriği göndermez.
+
+Diğer sağlayıcılar bu sunucuyu kullanmaz.
+
+### Google kullanıcı verileri
+
+Fluid Galaxy Mail'in Google API'lerinden aldığı bilgileri kullanması ve başka bir uygulamaya aktarması, Sınırlı Kullanım (Limited Use) koşulları dahil [Google API Hizmetleri Kullanıcı Verileri Politikası](https://developers.google.com/terms/api-services-user-data-policy)'na uygundur. Gmail verileri yalnızca e-postalarınızı uygulamada göstermek ve sizin isteğinizle yönetmek için kullanılır; reklam için kullanılmaz, satılmaz, insanlar tarafından okunmaz ve yapay zekâ modellerini eğitmek için kullanılmaz.
+
+### Gönderen logoları
+
+Gönderen logoları açıksa, logoyu bulmak için yalnızca göndericinin alan adı (ör. `google.com`) DuckDuckGo'nun simge hizmetine (icons.duckduckgo.com) gönderilir. E-posta adresi veya içerik gönderilmez. Bu özellik ayarlardan kapatılabilir.
 
 ### Görseller ve bağlantılar
 
@@ -78,9 +91,22 @@ When you sign in with OAuth, the app only requests the permissions needed to rea
 
 Data received from Yahoo/AOL accounts is used only to show your email in the app and to manage it at your request (mark as read, move, delete, send and so on). It is not used for advertising, targeting, profiling, monetization or engagement tracking, and it is never shared with or sold to third parties.
 
-### Gmail push notifications (optional)
+### Push notifications (Gmail and Outlook)
 
-When push is enabled for a Gmail account, the app registers with Gmail for new-mail notifications and sends your Firebase Cloud Messaging (FCM) device token to our own server running on Cloudflare. The server uses the Gmail access token once to confirm your email address and **does not store it**; it stores only a one-way hash (SHA-256) of your email address together with the FCM token. When new mail arrives, Google's notification (which contains no message content) is forwarded to your phone as a "mailbox changed" signal, and the phone then fetches the new mail directly from Gmail. Other providers do not use this server.
+To tell you about new mail right away, the app uses our own server running on Cloudflare. This server never receives, sees or stores the content of your email. The only things it stores are a one-way hash (SHA-256) of your email address and your phone's Firebase Cloud Messaging (FCM) token.
+
+- **Gmail:** your phone registers with Gmail for new-mail notifications itself, so the server never accesses Gmail data and never calls a Gmail API. To prove which address it owns, the phone sends the server a Google sign-in ID token (OpenID). This token grants no mail access; the server verifies it with Google's public keys and does not store it. When new mail arrives, Google tells the server only your address; the server sends your phone a "sync" signal that contains no mail data, and the phone fetches the new mail directly from Gmail.
+- **Outlook:** when registering, the phone sends a short-lived Microsoft Graph access token. The server uses it only to create or renew the new-mail subscription and does not store it. Microsoft notifies the server with the subscription id only, never with message content.
+
+Other providers do not use this server.
+
+### Google user data
+
+Fluid Galaxy Mail's use and transfer to any other app of information received from Google APIs will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements. Gmail data is used only to show your email in the app and to manage it at your request; it is not used for advertising, not sold, not read by humans, and not used to train AI models.
+
+### Sender logos
+
+When sender logos are on, only the sender's domain name (for example `google.com`) is sent to DuckDuckGo's icon service (icons.duckduckgo.com) to find the logo. No email address or content is sent. This can be turned off in Settings.
 
 ### Images and links
 
