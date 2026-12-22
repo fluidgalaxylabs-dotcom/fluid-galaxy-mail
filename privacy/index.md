@@ -50,13 +50,19 @@ Fluid Galaxy Mail'in Google API'lerinden aldığı bilgileri kullanması ve baş
 
 Gönderen logoları açıksa (varsayılan olarak açıktır), logoyu bulmak için yalnızca göndericinin alan adı (ör. google.com) kullanılır: sırayla Google DNS'e (dns.google), logosunu yayımlayan şirketin kendi sunucusuna, DuckDuckGo'nun (icons.duckduckgo.com) ve Google'ın (www.google.com/s2/favicons) simge hizmetlerine sorulur. Bu sunucular telefonunuzun IP adresini görür. E-posta adresiniz, göndericinin tam adresi veya posta içeriği gönderilmez. Sonuç cihazınızda saklanır ve aynı alan adı yeniden sorulmaz; logosu bulunamayan bir alan adı en erken 7 gün sonra yeniden sorulur. Spam klasöründeki postalar için logo sorulmaz. Bu özellik ayarlardan kapatılabilir.
 
+### Çeviri (Google ML Kit)
+
+E-postaların dilini algılamak ve çevirmek için Google ML Kit kullanılır. Algılama ve çeviri telefonunuzda yapılır; e-posta metni ve çevirisi Google'a gönderilmez. Dil modelleri gerektiğinde Google'dan indirilir.
+
+ML Kit, tanılama ve kullanım analizi için Google'a bazı teknik bilgiler gönderir: cihaz bilgisi (üretici, model, Android sürümü), uygulamanın adı ve sürümü, kurulum veya cihaz kimlikleri, algılanan dil, seçilen çeviri dilleri, metnin boyutu, performans ölçümleri ve hata kodları. Bu bilgiler şifreli bağlantıyla (HTTPS) gönderilir. Ayrıntılar: [ML Kit veri açıklaması](https://developers.google.com/ml-kit/android-data-disclosure).
+
 ### Görseller ve bağlantılar
 
 E-postalardaki uzak görseller varsayılan olarak engellenir. Görselleri yüklemeyi seçerseniz, göndericinin sunucusu IP adresiniz gibi bağlantı bilgilerini görebilir.
 
 ### Reklam ve analiz
 
-Uygulamada reklam veya üçüncü taraf analiz/izleme SDK'sı yoktur.
+Uygulamada reklam veya reklam amaçlı izleme yoktur ve biz kullanımınızı analiz etmeyiz. Tek istisna, Google ML Kit'in yukarıdaki "Çeviri" bölümünde açıklanan teknik tanılama ve kullanım bilgileridir.
 
 ### Yedekleme
 
@@ -124,13 +130,19 @@ Fluid Galaxy Mail's use and transfer to any other app of information received fr
 
 When sender logos are on (they are on by default), only the sender's domain name (for example google.com) is used to find the logo: it is looked up, in this order, at Google DNS (dns.google), at the company's own server when it publishes a logo, and at the icon services of DuckDuckGo (icons.duckduckgo.com) and Google (www.google.com/s2/favicons). These servers see your phone's IP address. Your email address, the sender's full address and the content of the mail are not sent. The result is kept on your device and the same domain is not looked up again; a domain for which no logo was found is asked about again after 7 days at the earliest. No logo is looked up for mail in the Spam folder. This can be turned off in Settings.
 
+### Translation (Google ML Kit)
+
+The app uses Google ML Kit to detect the language of email and to translate it. Detection and translation run on your phone; the text of your email and its translation are not sent to Google. Language models are downloaded from Google when needed.
+
+For diagnostics and usage analytics, ML Kit sends Google some technical information: device information (manufacturer, model, Android version), the app's name and version, installation or device identifiers, the detected language, the chosen translation languages, the size of the text, performance measurements and error codes. This information is sent over an encrypted connection (HTTPS). Details: [ML Kit data disclosure](https://developers.google.com/ml-kit/android-data-disclosure).
+
 ### Images and links
 
 Remote images in email are blocked by default. If you choose to load them, the sender's server may see connection information such as your IP address.
 
 ### Ads and analytics
 
-The app contains no ads and no third-party analytics or tracking SDKs.
+The app contains no ads and no advertising tracking, and we do not analyze how you use it. The only exception is the technical diagnostics and usage information sent by Google ML Kit, described under "Translation" above.
 
 ### Backups
 

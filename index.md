@@ -16,7 +16,7 @@ Fluid Galaxy Mail; Gmail, Outlook, Yahoo, iCloud, Yandex ve IMAP/SMTP destekleye
 - Desteklenen sağlayıcılarda şifre yerine resmi OAuth ile güvenli giriş
 - Uzak görseller varsayılan olarak engellenir, izleme pikselleri gösterilmez
 - Uygulama kilidi ve bildirimlerde içerik gizleme
-- Reklam yok, analiz/izleme SDK'sı yok
+- Reklam yok, reklam amaçlı izleme yok
 
 Uygulama, posta sunucularınıza doğrudan telefonunuzdan bağlanır. E-postalarınız bizim sunucularımıza gönderilmez.
 
@@ -29,7 +29,7 @@ Fluid Galaxy Mail brings your Gmail, Outlook, Yahoo, iCloud, Yandex and any othe
 - Secure sign-in with official OAuth instead of passwords where the provider supports it
 - Remote images blocked by default, tracking pixels not loaded
 - App lock and hidden notification content
-- No ads, no analytics or tracking SDKs
+- No ads, no advertising tracking
 
 The app connects directly from your phone to your mail servers. Your email is not sent to our servers.
 
