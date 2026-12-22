@@ -24,7 +24,7 @@ OAuth ile giriş yaptığınızda yalnızca e-postalarınızı okumak, yönetmek
 
 ### Harcamalar ve garanti belgeleri
 
-Uygulama, e-postalarınızdaki sipariş, fatura, abonelik ve garanti bilgilerini bulup Harcamalar bölümünde listeler. Bu tarama, IMAP ile bağlanan bir hesap eklendiğinde kendiliğinden başlar (POP3 hesapları taranmaz) ve yalnızca cihazınızda, sabit kurallarla yapılır; yapay zekâ kullanılmaz. Bulunan harcama ve garanti kayıtları yalnızca cihazınızda saklanır ve hiçbir sunucuya gönderilmez.
+Uygulama, e-postalarınızdaki sipariş, fatura, abonelik ve garanti bilgilerini bulup Harcamalar ve Garanti bölümlerinde listeler. Bu tarama, IMAP ile bağlanan bir hesap eklendiğinde kendiliğinden başlar (POP3 hesapları taranmaz) ve yalnızca cihazınızda, sabit kurallarla yapılır; yapay zekâ kullanılmaz. Bulunan harcama ve garanti kayıtları yalnızca cihazınızda saklanır ve hiçbir sunucuya gönderilmez.
 
 Yabancı para cinsinden bir harcamayı liraya çevirmek için uygulama, Türkiye Cumhuriyet Merkez Bankası'nın (www.tcmb.gov.tr) herkese açık günlük kur dosyasını indirir. Bu istekte yalnızca tarih yer alır; harcamanız, tutarınız veya hesabınız hakkında hiçbir bilgi gönderilmez. TCMB, her web sitesi gibi, telefonunuzun IP adresini görür.
 
@@ -62,7 +62,7 @@ Uygulamada reklam veya üçüncü taraf analiz/izleme SDK'sı yoktur.
 
 Uygulama içinden oluşturduğunuz yedek dosyası şifrenizle korunur ve yalnızca sizin seçtiğiniz konuma kaydedilir.
 
-### Verilerin silinmesi
+### Verilerin silinmesi {#verilerin-silinmesi}
 
 Bir hesabı uygulamadan kaldırdığınızda o hesaba ait önbellek ve giriş bilgileri cihazdan, anlık bildirim kaydı da sunucumuzdan silinir. Uygulamayı kaldırdığınızda cihazdaki tüm veriler silinir; sunucudaki anlık bildirim kaydı yukarıda belirtilen süre içinde kendiliğinden silinir.
 
@@ -98,7 +98,7 @@ When you sign in with OAuth, the app only requests the permissions needed to rea
 
 ### Spending and warranty records
 
-The app finds orders, invoices, subscriptions and warranty details in your email and lists them in its Spending section. This scan starts by itself once an account that connects over IMAP is added (POP3 accounts are not scanned) and runs only on your device, with fixed rules; no AI is used. The spending and warranty records it finds are stored only on your device and are not sent to any server.
+The app finds orders, invoices, subscriptions and warranty details in your email and lists them in its Spending and Warranty sections. This scan starts by itself once an account that connects over IMAP is added (POP3 accounts are not scanned) and runs only on your device, with fixed rules; no AI is used. The spending and warranty records it finds are stored only on your device and are not sent to any server.
 
 To convert a purchase in a foreign currency to Turkish lira, the app downloads the public daily exchange-rate file of the Central Bank of the Republic of Türkiye (www.tcmb.gov.tr). The request contains only the date; nothing about your purchase, amount or account is sent. Like any website, the bank's server sees your phone's IP address.
 
@@ -136,7 +136,7 @@ The app contains no ads and no third-party analytics or tracking SDKs.
 
 A backup file you create in the app is protected with your password and saved only where you choose.
 
-### Deleting data
+### Deleting data {#deleting-data}
 
 Removing an account from the app deletes its cached mail and credentials from the device, and its push notification record from our server. Uninstalling the app deletes all data on the device; the push notification record on the server is deleted automatically within the period given above.
 
