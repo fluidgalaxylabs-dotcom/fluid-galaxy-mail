@@ -28,6 +28,12 @@ Uygulama, e-postalarınızdaki sipariş, fatura, abonelik ve garanti bilgilerini
 
 Yabancı para cinsinden bir harcamayı liraya çevirmek için uygulama, Türkiye Cumhuriyet Merkez Bankası'nın (www.tcmb.gov.tr) herkese açık günlük kur dosyasını indirir. Bu istekte yalnızca tarih yer alır; harcamanız, tutarınız veya hesabınız hakkında hiçbir bilgi gönderilmez. TCMB, her web sitesi gibi, telefonunuzun IP adresini görür.
 
+Bankanızın gönderdiği kart ekstresi postalarından banka ve kart adı, kartın son dört hanesi, dönem borcu, asgari tutar, son ödeme tarihi ve kalan taksit bilgisi de okunur. Bu bilgiler yalnızca cihazınızda saklanır. Yaklaşan ödemeler ve aşılan bütçe limitleri için hatırlatma bildirimleri cihazınızda oluşturulur; bildirimde tutar yazmaz.
+
+### Kişiler (isteğe bağlı)
+
+İzin verirseniz uygulama, alıcı alanına yazarken ad ve e-posta adresi önermek için telefonunuzdaki kişileri okur. Kişiler yalnızca cihazınızda kullanılır ve hiçbir sunucuya gönderilmez. Seçtiğiniz alıcının adresi, postayı göndermek için posta sağlayıcınıza iletilir. İzni telefonun ayarlarından istediğiniz zaman kaldırabilirsiniz; uygulamanın geri kalanı çalışmaya devam eder.
+
 ### Yahoo ve AOL verileri
 
 Yahoo/AOL hesaplarından alınan veriler yalnızca e-postalarınızı uygulamada göstermek, sizin isteğinizle yönetmek (okundu işaretleme, taşıma, silme, gönderme vb.) ve cihazınızda harcama ile garanti kayıtlarınızı listelemek için kullanılır. Bu veriler reklam, hedefleme, profil çıkarma, para kazanma veya etkileşim takibi için kullanılmaz; hiçbir üçüncü tarafla paylaşılmaz veya satılmaz.
@@ -70,6 +76,8 @@ Uygulama içinden oluşturduğunuz yedek dosyası şifrenizle korunur ve yalnız
 
 ### Verilerin silinmesi {#verilerin-silinmesi}
 
+E-postalarınız yalnızca kendi posta sağlayıcınızın sunucusunda ve cihazınızda durur; bizim sunucumuzda tutulmaz. Bizim sunucumuzda yalnızca yukarıda açıklanan anlık bildirim kaydı bulunur. Bir hesabı uygulamadan kaldırmak, posta sağlayıcınızdaki e-postalarınızı silmez; onları uygulamadan veya sağlayıcınızın kendi hizmetinden silebilirsiniz.
+
 Bir hesabı uygulamadan kaldırdığınızda o hesaba ait önbellek ve giriş bilgileri cihazdan, anlık bildirim kaydı da sunucumuzdan silinir. Uygulamayı kaldırdığınızda cihazdaki tüm veriler silinir; sunucudaki anlık bildirim kaydı yukarıda belirtilen süre içinde kendiliğinden silinir.
 
 Gmail hesabınıza ait anlık bildirim kaydının sunucumuzdan hemen silinmesini isterseniz, uygulamayı kullanmadan da, ilgili Gmail adresinden fluidgalaxylabs@gmail.com adresine yazmanız yeterlidir. Outlook hesapları için sunucumuzda e-posta adresinizle eşleştirilebilecek bir kayıt bulunmadığından bu yolla arama yapılamaz; Outlook kaydı, hesabı uygulamadan kaldırdığınızda hemen, uygulamayı kaldırdığınızda ise en geç 4 gün içinde kendiliğinden silinir. Sunucumuzda bunlardan başka size ait bir veri tutulmaz.
@@ -107,6 +115,12 @@ When you sign in with OAuth, the app only requests the permissions needed to rea
 The app finds orders, invoices, subscriptions and warranty details in your email and lists them in its Spending and Warranty sections. This scan starts by itself once an account that connects over IMAP is added (POP3 accounts are not scanned) and runs only on your device, with fixed rules; no AI is used. The spending and warranty records it finds are stored only on your device and are not sent to any server.
 
 To convert a purchase in a foreign currency to Turkish lira, the app downloads the public daily exchange-rate file of the Central Bank of the Republic of Türkiye (www.tcmb.gov.tr). The request contains only the date; nothing about your purchase, amount or account is sent. Like any website, the bank's server sees your phone's IP address.
+
+From card statement emails sent by your bank, the app also reads the bank and card name, the card's last four digits, the statement balance, minimum payment, due date and remaining installments. This information is stored only on your device. Reminders about upcoming payments and exceeded budget limits are created on your device and never show an amount.
+
+### Contacts (optional)
+
+If you allow it, the app reads the contacts on your phone to suggest names and email addresses while you type a recipient. Contacts are used only on your device and are not sent to any server. The address of the recipient you choose is passed to your mail provider in order to send the message. You can withdraw the permission at any time in your phone's settings; the rest of the app keeps working.
 
 ### Yahoo and AOL data
 
@@ -149,6 +163,8 @@ The app contains no ads and no advertising tracking, and we do not analyze how y
 A backup file you create in the app is protected with your password and saved only where you choose.
 
 ### Deleting data {#deleting-data}
+
+Your email is kept only on your own mail provider's server and on your device; it is not kept on our server. Our server holds only the push notification record described above. Removing an account from the app does not delete the email held by your mail provider; you can delete that email in the app or in your provider's own service.
 
 Removing an account from the app deletes its cached mail and credentials from the device, and its push notification record from our server. Uninstalling the app deletes all data on the device; the push notification record on the server is deleted automatically within the period given above.
 
