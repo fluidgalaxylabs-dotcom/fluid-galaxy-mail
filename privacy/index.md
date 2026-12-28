@@ -4,7 +4,7 @@ title: Gizlilik Politikası / Privacy Policy
 
 # Fluid Galaxy Mail: Gizlilik Politikası / Privacy Policy
 
-Son güncelleme / Last updated: 22 December 2026
+Son güncelleme / Last updated: 28 December 2026
 
 ## Türkçe
 
@@ -52,9 +52,9 @@ Bu kayıtlar, hesabı uygulamadan kaldırdığınızda silinir. Telefonunuz kayd
 
 Fluid Galaxy Mail'in Google API'lerinden aldığı bilgileri kullanması ve başka bir uygulamaya aktarması, Sınırlı Kullanım (Limited Use) koşulları dahil [Google API Hizmetleri Kullanıcı Verileri Politikası](https://developers.google.com/terms/api-services-user-data-policy)'na uygundur. Gmail verileri yalnızca e-postalarınızı uygulamada göstermek, sizin isteğinizle yönetmek ve cihazınızda harcama ile garanti kayıtlarınızı listelemek için kullanılır; reklam için kullanılmaz, satılmaz, insanlar tarafından okunmaz ve yapay zekâ modellerini eğitmek için kullanılmaz.
 
-### Gönderen logoları
+### Gönderen ve firma logoları
 
-Gönderen logoları açıksa (varsayılan olarak açıktır), logoyu bulmak için yalnızca göndericinin alan adı (ör. google.com) kullanılır: sırayla Google DNS'e (dns.google), logosunu yayımlayan şirketin kendi sunucusuna, DuckDuckGo'nun (icons.duckduckgo.com) ve Google'ın (www.google.com/s2/favicons) simge hizmetlerine sorulur. Bu sunucular telefonunuzun IP adresini görür. E-posta adresiniz, göndericinin tam adresi veya posta içeriği gönderilmez. Sonuç cihazınızda saklanır ve aynı alan adı yeniden sorulmaz; logosu bulunamayan bir alan adı en erken 7 gün sonra yeniden sorulur. Spam klasöründeki postalar için logo sorulmaz. Bu özellik ayarlardan kapatılabilir.
+Gönderen logoları açıksa (varsayılan olarak açıktır), logoyu bulmak için yalnızca göndericinin alan adı (ör. google.com) kullanılır. Harcamalar bölümünde de bir harcamanın firmasının logosunu göstermek için aynı şekilde yalnızca firmanın alan adı kullanılır; harcamanın tutarı, tarihi veya içeriği gönderilmez. Alan adı sırayla Google DNS'e (dns.google), logosunu yayımlayan şirketin kendi sunucusuna, DuckDuckGo'nun (icons.duckduckgo.com) ve Google'ın (www.google.com/s2/favicons) simge hizmetlerine sorulur. Bu sunucular telefonunuzun IP adresini görür. E-posta adresiniz, göndericinin tam adresi veya posta içeriği gönderilmez. Sonuç cihazınızda saklanır ve aynı alan adı yeniden sorulmaz; logosu bulunamayan bir alan adı en erken 7 gün sonra yeniden sorulur. Spam klasöründeki postalar için logo sorulmaz. Bu özellik ayarlardan kapatılabilir.
 
 ### Çeviri (Google ML Kit)
 
@@ -140,9 +140,9 @@ These records are deleted when you remove the account from the app. If your phon
 
 Fluid Galaxy Mail's use and transfer to any other app of information received from Google APIs will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements. Gmail data is used only to show your email in the app, to manage it at your request and to list your spending and warranty records on your device; it is not used for advertising, not sold, not read by humans, and not used to train AI models.
 
-### Sender logos
+### Sender and company logos
 
-When sender logos are on (they are on by default), only the sender's domain name (for example google.com) is used to find the logo: it is looked up, in this order, at Google DNS (dns.google), at the company's own server when it publishes a logo, and at the icon services of DuckDuckGo (icons.duckduckgo.com) and Google (www.google.com/s2/favicons). These servers see your phone's IP address. Your email address, the sender's full address and the content of the mail are not sent. The result is kept on your device and the same domain is not looked up again; a domain for which no logo was found is asked about again after 7 days at the earliest. No logo is looked up for mail in the Spam folder. This can be turned off in Settings.
+When sender logos are on (they are on by default), only the sender's domain name (for example google.com) is used to find the logo. In the Spending section, the logo of a purchase's company is found in the same way, using only the company's domain name; the amount, date or content of the purchase is not sent. The domain is looked up, in this order, at Google DNS (dns.google), at the company's own server when it publishes a logo, and at the icon services of DuckDuckGo (icons.duckduckgo.com) and Google (www.google.com/s2/favicons). These servers see your phone's IP address. Your email address, the sender's full address and the content of the mail are not sent. The result is kept on your device and the same domain is not looked up again; a domain for which no logo was found is asked about again after 7 days at the earliest. No logo is looked up for mail in the Spam folder. This can be turned off in Settings.
 
 ### Translation (Google ML Kit)
 
